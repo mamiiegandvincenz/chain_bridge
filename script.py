@@ -1,0 +1,4 @@
+# script.py
+counter = 0  # Initial counter
+
+# Optimized for faster chain parsing
