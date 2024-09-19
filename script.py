@@ -6,3 +6,5 @@ counter = 0  # Initial counter
 def deploy_contract(code): pass  # Contract deployment
 
 # Enhanced security with checks
+
+chain_id = 1  # Mainnet chain ID
