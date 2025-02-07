@@ -12,3 +12,5 @@ chain_id = 1  # Mainnet chain ID
 def batch_transactions(txs): return txs  # Batch processing
 
 # Fixed compatibility with new chains
+
+def calculate_hash(data): return hash(data)  # Placeholder for hash function
