@@ -16,3 +16,5 @@ def batch_transactions(txs): return txs  # Batch processing
 def calculate_hash(data): return hash(data)  # Placeholder for hash function
 
 def async_call(func): return func()  # Async wrapper
+
+def validate_address(addr): return len(addr) > 0  # Basic address check
